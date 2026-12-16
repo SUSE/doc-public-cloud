@@ -175,9 +175,13 @@
     </para>
    </listitem>
   </itemizedlist>
+  <!-- Leave this commented out, otherwise it will result in a broken link as there are
+   no release notes for SLE Public Cloud -->
+   <!-- 
   <para>
    For an overview of technology previews shipped with your product, see the
    release notes at <link xlink:href="&sc-rn;"/>.
   </para>
+  -->
  </sect1>
 </appendix>
